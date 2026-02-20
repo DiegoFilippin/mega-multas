@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mega Multas - Cancele Sua Multa de Transito Agora</title>
+  <meta name="description" content="Especialistas em cancelamento de multas de transito. 87% de taxa de sucesso. Analise gratuita em 24h." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="urgency-bar">
+    <div class="urgency-bar__inner">
+      <span class="urgency-bar__dot"></span>
+      <strong>ATENCAO:</strong> Voce tem apenas <span id="countdown" class="urgency-bar__timer">30</span> dias para recorrer. O prazo esta correndo agora!
+      <a href="#cta" class="urgency-bar__cta">Analisar agora &rarr;</a>
+    </div>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo"><span class="logo-mega">MEGA</span><span class="logo-multas">MULTAS</span></a>
+      <nav class="nav__links">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#precos">Precos</a>
+        <a href="#faq">Duvidas</a>
+      </nav>
+      <a href="#precos" class="btn btn--nav">Assinar agora</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#precos">Precos</a>
+    <a href="#faq">Duvidas</a>
+    <a href="#precos" class="btn btn--nav">Assinar agora</a>
+  </div>
+
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__left">
+        <div class="hero__badge">Assinatura por R$&nbsp;29,90/mes &middot; Cancele quando quiser</div>
+        <h1 class="hero__title">Voce tem o direito de <span class="hero__title--highlight">contestar sua multa</span> &mdash; e nos fazemos isso por voce.</h1>
+        <p class="hero__sub">Quando voce recebe uma multa, tem direito de contesta-la administrativamente <strong>sem precisar de advogado</strong>. Nos analisamos os fundamentos legais, identificamos vicios formais e elaboramos o recurso completo. Tudo online, sem burocracia.</p>
+        <div class="hero__guarantee">
+          <div class="guarantee-box">
+            <div class="guarantee-box__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div><strong>Assinatura simples, sem surpresas</strong><p>R$ 29,90/mes com direito a 3 recursos mensais. Cancele quando quiser, sem fidelidade.</p></div>
+          </div>
+        </div>
+        <div class="hero__cta-group">
+          <a href="#precos" class="btn btn--hero">Assinar por R$ 29,90/mes &rarr;</a>
+          <p class="hero__cta-note">3 recursos por mes &middot; 100% digital &middot; Cancele quando quiser</p>
+        </div>
+        <div class="hero__social-proof">
+          <div class="sp-avatars"><div class="sp-av">CM</div><div class="sp-av">AF</div><div class="sp-av">RS</div><div class="sp-av">JL</div><div class="sp-av">+</div></div>
+          <p><strong>Mais de 5.000 motoristas</strong> ja cancelaram suas multas conosco</p>
+        </div>
+      </div>
+      <div class="hero__right">
+        <div class="result-showcase">
+          <div class="rs__header"><div class="rs__status"><span class="rs__dot"></span>MULTA CANCELADA</div><div class="rs__date">Hoje, 14:32</div></div>
+          <div class="rs__infraction">Excesso de velocidade &mdash; 41 a 50 km/h acima</div>
+          <div class="rs__comparison">
+            <div class="rs__before"><div class="rs__label">Valor original</div><div class="rs__amount rs__amount--strike">R$ 880,41</div><div class="rs__sublabel">+ 7 pontos na CNH</div></div>
+            <div class="rs__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+            <div class="rs__after"><div class="rs__label">Voce pagou</div><div class="rs__amount rs__amount--zero">R$ 0,00</div><div class="rs__sublabel">0 pontos na CNH</div></div>
+          </div>
+          <div class="rs__savings">Carlos M. economizou R$ 880,41 &mdash; Sao Paulo, SP</div>
+          <div class="rs__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <div class="rs__divider"></div>
+          <div class="rs__mini-feed">
+            <div class="rs__mini-item"><span class="rs__mini-dot"></span><span><strong>Ana F.</strong> cancelou multa de R$ 293 &mdash; ha 2h</span></div>
+            <div class="rs__mini-item"><span class="rs__mini-dot"></span><span><strong>Ricardo S.</strong> economizou R$ 1.200 &mdash; ha 5h</span></div>
+            <div class="rs__mini-item"><span class="rs__mini-dot"></span><span><strong>Juliana L.</strong> cancelou multa de R$ 440 &mdash; ha 8h</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="logos-bar">
+    <div class="container logos-bar__inner">
+      <span class="logos-bar__label">Atuamos em todos os orgaos de transito do Brasil:</span>
+      <div class="logos-bar__items"><span>DETRAN</span><span class="sep">&middot;</span><span>JARI</span><span class="sep">&middot;</span><span>CETRAN</span><span class="sep">&middot;</span><span>CONTRAN</span><span class="sep">&middot;</span><span>SENATRAN</span></div>
+    </div>
+  </div>
+
+  <section class="stats-section">
+    <div class="container stats-grid">
+      <div class="stat-card reveal"><div class="stat-card__num" data-target="5000" data-prefix="+" data-suffix="">+0</div><div class="stat-card__lbl">Multas canceladas</div></div>
+      <div class="stat-card reveal"><div class="stat-card__num" data-target="87" data-suffix="%">0%</div><div class="stat-card__lbl">Taxa de sucesso</div></div>
+      <div class="stat-card reveal"><div class="stat-card__num" data-target="4.2" data-prefix="R$" data-suffix="M">R$0M</div><div class="stat-card__lbl">Economizados pelos clientes</div></div>
+      <div class="stat-card reveal"><div class="stat-card__num" data-target="24" data-suffix="h">0h</div><div class="stat-card__lbl">Para analise inicial</div></div>
+    </div>
+  </section>
+
+  <section class="problem-section">
+    <div class="container problem-inner">
+      <div class="section-label">O PROBLEMA</div>
+      <h2 class="section-title">Voce sabia que <span class="highlight-text">ate 40% das multas</span> tem irregularidades que podem anula-las?</h2>
+      <div class="problem-grid">
+        <div class="problem-item reveal">
+          <div class="problem-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg></div>
+          <h3>Equipamentos descalibrados</h3>
+          <p>Radares e lombadas eletronicas precisam de calibracao periodica. Muitos estao fora do prazo e as multas geradas sao invalidas.</p>
+        </div>
+        <div class="problem-item reveal">
+          <div class="problem-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+          <h3>Erros no auto de infracao</h3>
+          <p>Dados incorretos do veiculo, local da infracao errado, agente sem autorizacao &mdash; qualquer erro formal pode invalidar a multa.</p>
+        </div>
+        <div class="problem-item reveal">
+          <div class="problem-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5.52 19c.64-2.2 1.84-3 3.22-3h6.52c1.38 0 2.58.8 3.22 3"/><circle cx="12" cy="10" r="3"/><circle cx="12" cy="12" r="10"/></svg></div>
+          <h3>Sinalizacao inadequada</h3>
+          <p>Placas de velocidade apagadas, mal posicionadas ou sem visibilidade. Se a sinalizacao e falha, a multa nao tem validade legal.</p>
+        </div>
+      </div>
+      <div class="problem-cta reveal">
+        <p>A maioria dos motoristas simplesmente <strong>paga a multa sem questionar</strong> &mdash; e perde dinheiro que poderia ficar no bolso.</p>
+        <a href="#precos" class="btn btn--secondary">Ver planos e comecar &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="como-funciona">
+    <div class="container">
+      <div class="section-label">PROCESSO SIMPLES</div>
+      <h2 class="section-title">Como funciona</h2>
+      <p class="how__sub">Da multa ao recurso em minutos. Nossa equipe faz todo o trabalho pesado.</p>
+      <div class="how__steps-visual reveal">
+        <div class="how__step-v">
+          <div class="how__icon-wrap">
+            <div class="how__icon how__icon--1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+            <div class="how__badge">01</div>
+          </div>
+          <h3>Informe a multa</h3>
+          <p>Acesse a plataforma e envie a foto ou PDF do auto de infracao. Leva menos de 1 minuto.</p>
+        </div>
+        <div class="how__connector"></div>
+        <div class="how__step-v">
+          <div class="how__icon-wrap">
+            <div class="how__icon how__icon--2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+            <div class="how__badge">02</div>
+          </div>
+          <h3>Analise juridica</h3>
+          <p>Nossa equipe identifica vicios formais, erros de enquadramento e os melhores fundamentos para o recurso.</p>
+        </div>
+        <div class="how__connector"></div>
+        <div class="how__step-v">
+          <div class="how__icon-wrap">
+            <div class="how__icon how__icon--3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
+            <div class="how__badge">03</div>
+          </div>
+          <h3>Recurso gerado</h3>
+          <p>Um recurso completo, fundamentado e personalizado e elaborado e enviado ao orgao competente.</p>
+        </div>
+        <div class="how__connector"></div>
+        <div class="how__step-v">
+          <div class="how__icon-wrap">
+            <div class="how__icon how__icon--4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
+            <div class="how__badge">04</div>
+          </div>
+          <h3>85% de sucesso</h3>
+          <p>Acompanhe o resultado pelo painel. Na maioria dos casos, a multa e cancelada ou reduzida.</p>
+        </div>
+      </div>
+      <div class="how__cta reveal"><a href="#precos" class="btn btn--primary">Comecar agora &rarr;</a></div>
+    </div>
+  </section>
+
+  <section class="benefits" id="resultados">
+    <div class="container">
+      <div class="section-label">POR QUE NOS</div>
+      <h2 class="section-title">Por que a Mega Multas e a <span class="highlight-text">escolha certa</span> para voce</h2>
+      <div class="benefits__grid">
+        <div class="ben-card ben-card--featured reveal">
+          <div class="ben-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Sem precisar de advogado</h3>
+          <p>Voce tem direito legal de contestar administrativamente. Nos elaboramos o recurso completo por voce &mdash; <strong>sem honorarios advocaticios</strong>.</p>
+          <div class="ben-card__badge">DIREITO SEU</div>
+        </div>
+        <div class="ben-card reveal">
+          <div class="ben-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <h3>Analise juridica real</h3>
+          <p>Identificamos vicios formais, erros de enquadramento, ausencia de provas e irregularidades no equipamento autuador.</p>
+        </div>
+        <div class="ben-card reveal">
+          <div class="ben-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+          <h3>100% digital e sem burocracia</h3>
+          <p>Sem filas, sem cartorio, sem deslocamento. Envie o auto de infracao e receba o recurso pronto.</p>
+        </div>
+        <div class="ben-card reveal">
+          <div class="ben-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3>Especialistas em legislacao de transito</h3>
+          <p>Equipe especializada em direito de transito, CTB e jurisprudencia do CONTRAN. Atuamos em todas as instancias.</p>
+        </div>
+        <div class="ben-card reveal">
+          <div class="ben-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+          <h3>Recursos em todas as instancias</h3>
+          <p>Atuamos na 1a instancia (DETRAN/orgao autuador), JARI e CETRAN/CONTRAN sem custo adicional de analise.</p>
+        </div>
+        <div class="ben-card reveal">
+          <div class="ben-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h3>Qualquer estado, qualquer orgao</h3>
+          <p>Atendemos multas de qualquer estado &mdash; federal, estadual ou municipal. Conhecemos cada DETRAN, JARI e CETRAN do pais.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-label">DEPOIMENTOS REAIS</div>
+      <h2 class="section-title">Veja o que nossos clientes <span class="highlight-text">estao dizendo</span></h2>
+      <div class="tgrid">
+        <div class="tcard reveal">
+          <div class="tcard__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Levei uma multa por avanco de sinal, mas o radar estava sem placa de advertencia. O recurso foi aceito e a multa cancelada em 40 dias.&rdquo;</p>
+          <div class="tcard__foot"><div class="tcard__author"><div class="tcard__av">MT</div><div><div class="tcard__name">Marcos T.</div><div class="tcard__city">Sao Paulo, SP</div></div></div><div class="tcard__saved">Multa cancelada</div></div>
+        </div>
+        <div class="tcard tcard--featured reveal">
+          <div class="tcard__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Tinha 3 multas de velocidade do mesmo trecho. As 3 foram canceladas por erro no enquadramento. Recomendo muito.&rdquo;</p>
+          <div class="tcard__foot"><div class="tcard__author"><div class="tcard__av">PL</div><div><div class="tcard__name">Patricia L.</div><div class="tcard__city">Porto Alegre, RS</div></div></div><div class="tcard__saved">3 multas canceladas</div></div>
+        </div>
+        <div class="tcard reveal">
+          <div class="tcard__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>&ldquo;Achei que nao tinha chance nenhuma, mas a equipe identificou que o agente nao assinou o auto corretamente. Multa cancelada.&rdquo;</p>
+          <div class="tcard__foot"><div class="tcard__author"><div class="tcard__av">RA</div><div><div class="tcard__name">Ricardo A.</div><div class="tcard__city">Goiania, GO</div></div></div><div class="tcard__saved">Multa cancelada</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fine-types">
+    <div class="container">
+      <div class="section-label">COBERTURA</div>
+      <h2 class="section-title">Recorremos de <span class="highlight-text">qualquer tipo de infracao</span></h2>
+      <div class="fine-types__grid">
+        <div class="fine-tag">&#10003; Excesso de velocidade</div>
+        <div class="fine-tag">&#10003; Avanco de sinal</div>
+        <div class="fine-tag">&#10003; Uso de celular ao volante</div>
+        <div class="fine-tag">&#10003; Estacionamento irregular</div>
+        <div class="fine-tag">&#10003; Conversao proibida</div>
+        <div class="fine-tag">&#10003; Ultrapassagem indevida</div>
+        <div class="fine-tag">&#10003; Faixa exclusiva de onibus</div>
+        <div class="fine-tag">&#10003; Documentacao irregular</div>
+        <div class="fine-tag">&#10003; Rodizio municipal</div>
+        <div class="fine-tag">&#10003; Radar fixo ou movel</div>
+        <div class="fine-tag">&#10003; Semaforo amarelo</div>
+        <div class="fine-tag">&#10003; Outras infracoes</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="container faq__inner">
+      <div class="faq__header">
+        <div class="section-label">DUVIDAS FREQUENTES</div>
+        <h2 class="section-title">Tudo que voce precisa <span class="highlight-text">saber antes de comecar</span></h2>
+      </div>
+      <div class="faq__list">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)"><span>Qualquer multa pode ser recorrida?</span><div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+          <div class="faq-a">A maioria pode. Multas com vicios formais &mdash; como ausencia de imagem, erro de placa, enquadramento incorreto ou equipamento sem afericao &mdash; tem alta chance de cancelamento. Multas flagrantes com prova solida tem menor probabilidade, mas ainda podem ser contestadas em segunda instancia.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)"><span>Quanto tempo leva o processo?</span><div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+          <div class="faq-a">A 1a instancia (DETRAN/orgao autuador) leva em media <strong>30 a 90 dias</strong>. Se negado, podemos recorrer a JARI (Junta Administrativa de Recursos de Infracoes) e ao CETRAN, com prazos adicionais. Acompanhamos todo o processo.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)"><span>E se o recurso for negado?</span><div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+          <div class="faq-a">Avaliamos o recurso em segunda instancia sem custo adicional. Caso todas as instancias sejam esgotadas, a multa volta ao status original &mdash; mas voce tera exercido seu direito legal plenamente.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)"><span>Preciso pagar a multa enquanto o recurso esta em andamento?</span><div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+          <div class="faq-a">Nao e obrigatorio pagar durante o processo de recurso. A <strong>suspensao do prazo de pagamento</strong> ocorre enquanto o recurso esta pendente de julgamento.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)"><span>Como funciona o pagamento do servico?</span><div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+          <div class="faq-a">Cobramos uma <strong>assinatura de R$ 29,90 mensais</strong> pelo servico de elaboracao do recurso. O pagamento e feito via PIX ou cartao. Voce pode cancelar a qualquer momento.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)"><span>Voces atuam em todo o Brasil?</span><div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+          <div class="faq-a">Sim. Atendemos multas de qualquer estado e qualquer orgao autuador &mdash; federal, estadual ou municipal. Nao importa onde a multa foi aplicada.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing-section" id="precos">
+    <div class="container pricing-inner">
+      <div class="section-label">PLANOS</div>
+      <h2 class="section-title">Escolha o plano <span class="highlight-text">ideal para voce</span></h2>
+      <div class="pricing-grid pricing-grid--single">
+        <div class="pricing-card pricing-card--featured reveal">
+          <div class="pricing-card__header">
+            <div class="pricing-card__name">Plano Mensal</div>
+            <div class="pricing-card__price"><span class="price-currency">R$</span><span class="price-value">29</span><span class="price-cents">,90</span></div>
+            <div class="pricing-card__period">por mes &middot; cancele quando quiser</div>
+          </div>
+          <ul class="pricing-card__features">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span><strong>3 recursos</strong> por mes</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>Analise juridica completa</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>Recurso redigido por especialistas</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>Todas as instancias incluidas (JARI, CETRAN)</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>Pagamento via PIX ou cartao</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>Cancele quando quiser, sem multa</span></li>
+          </ul>
+          <a href="https://wa.me/5511999999999?text=Ola!%20Quero%20assinar%20o%20plano%20mensal." class="btn btn--hero pricing-btn" target="_blank">Assinar por R$ 29,90/mes &rarr;</a>
+        </div>
+      </div>
+      <p class="pricing-disclaimer">Pagamento via PIX ou cartao. Sem fidelidade. Cancele quando quiser.</p>
+    </div>
+  </section>
+
+  <section class="cta-section" id="cta">
+    <div class="container cta-section__inner">
+      <div class="cta-urgency">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Prazo para recurso: voce tem apenas 30 dias a partir da notificacao!
+      </div>
+      <h2 class="cta-title">Nao deixe sua multa vencer. <span class="highlight-text">Comece agora.</span></h2>
+      <p class="cta-sub">Assine por R$ 29,90 e envie sua multa hoje. Nossa equipe elabora o recurso completo para voce.</p>
+      <div class="cta-buttons">
+        <a href="https://wa.me/5511999999999?text=Ola!%20Quero%20assinar%20o%20plano%20mensal." class="btn btn--cta" target="_blank">Assinar por R$ 29,90/mes &rarr;</a>
+      </div>
+      <p class="cta-disclaimer">Pagamento via PIX ou cartao. Cancele quando quiser. Dados protegidos pela LGPD.</p>
+      <div class="cta-trust-row">
+        <div class="cta-trust__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Sem fidelidade</div>
+        <div class="cta-trust__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Dados protegidos</div>
+        <div class="cta-trust__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Resposta em 24h</div>
+        <div class="cta-trust__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Cancele quando quiser</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo"><span class="logo-mega">MEGA</span><span class="logo-multas">MULTAS</span></a>
+        <p>Especialistas em cancelamento de multas de transito em todo o Brasil. Mais de 5.000 motoristas atendidos.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#precos">Planos</a>
+        <a href="#faq">Duvidas</a>
+        <a href="#cta">Contato</a>
+      </div>
+      <div class="footer__legal">
+        <a href="#">Politica de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">&copy; 2025 Mega Multas. Todos os direitos reservados. Este servico nao constitui consultoria juridica formal.</div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5511999999999?text=Ola!%20Quero%20recorrer%20de%20uma%20multa." class="wa-float" target="_blank" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
